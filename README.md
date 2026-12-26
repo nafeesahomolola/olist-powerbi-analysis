@@ -26,9 +26,9 @@ Dashboard figures were reconciled against my separate SQL analysis: average revi
 
 ## Key Insights
 1. Revenue grew quickly through 2017, peaked in November 2017, then levelled off in 2018.
-2. About 8% of delivered orders arrive late. They average 2.57 stars vs 4.29 for on-time orders.
-3. Late delivery vary by state, from about 6% in São Paulo and Minas Gerais to about 14% in BA. 
-4. Late delivery rose in November 2017 and peaked in March 2018 (reason not visible in the data).
+2. About 8% of delivered orders arrive late.
+3. Late delivery vary by state, from about 6% in SP and MG to about 14% in BA. 
+4. Late delivery rose in November 2017 and peaked in March 2018.
 5. About 3% of orders never reached "delivered" status; most were shipped with no delivery recorded, or cancelled/unavailable.
 
 ## Recommendations
@@ -37,7 +37,6 @@ Dashboard figures were reconciled against my separate SQL analysis: average revi
 - Review orders stuck in "shipped" status with no delivery date
 
 ## Limitations
-- Results show associations, not proven causes
 - 2016 excluded from trends (almost no orders)
 - About 1.4% of order items had products missing from the import and are excluded from category analysis
 - Review scores exist only for orders where the customer left a review
